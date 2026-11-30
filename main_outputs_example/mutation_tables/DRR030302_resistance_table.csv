@@ -14,11 +14,13 @@ DRR030302,RT,NRTI,DDI,didanosine,0,Susceptible
 DRR030302,RT,NRTI,FTC,emtricitabine,0,Susceptible
 DRR030302,RT,NRTI,3TC,lamivudine,0,Susceptible
 DRR030302,RT,NRTI,TDF,tenofovir,0,Susceptible
-DRR030302,RT,NNRTI,DOR,doravirine,10,Potential Low-Level Resistance
-DRR030302,RT,NNRTI,EFV,efavirenz,0,Susceptible
-DRR030302,RT,NNRTI,ETR,etravirine,10,Potential Low-Level Resistance
-DRR030302,RT,NNRTI,NVP,nevirapine,10,Potential Low-Level Resistance
-DRR030302,RT,NNRTI,RPV,rilpivirine,10,Potential Low-Level Resistance
+DRR030302,RT,NRTI,ISL,islatravir,0,Susceptible
+DRR030302,RT,NNRTI,DOR,doravirine,5,Susceptible
+DRR030302,RT,NNRTI,EFV,efavirenz,5,Susceptible
+DRR030302,RT,NNRTI,ETR,etravirine,5,Susceptible
+DRR030302,RT,NNRTI,NVP,nevirapine,5,Susceptible
+DRR030302,RT,NNRTI,RPV,rilpivirine,5,Susceptible
+DRR030302,RT,NNRTI,DPV,dapivirine,5,Susceptible
 DRR030302,IN,INSTI,BIC,bictegravir,0,Susceptible
 DRR030302,IN,INSTI,CAB,cabotegravir,0,Susceptible
 DRR030302,IN,INSTI,DTG,dolutegravir,0,Susceptible
