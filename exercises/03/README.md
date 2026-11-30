@@ -2,7 +2,7 @@
 
 In Exercise 2, you used `sierra-local` to predict HIV drug resistance from a consensus sequence. In this exercise, you will start with raw sequencing reads and run HIV drug-resistance analysis as part of the `nf-core/viralrecon` Nextflow pipeline.
 
-These instructions were written for GitHub Codespaces and use Singularity. On a local Linux computer or Windows with WSL, you can also use Singularity. On macOS, use Docker. Step 5 provides separate commands for Singularity and Docker; choose the one for your environment.
+These instructions were written for GitHub Codespaces and use Singularity. On a local Linux computer or Windows with WSL, you can also use Singularity. On macOS, use Docker. Step 4 provides separate commands for Singularity and Docker; choose the one for your environment.
 
 The HIV drug-resistance workflow used in this exercise is available on the `dev` branch. Karolinska Institutet, Karolinska University Laboratory, and the Bioinformatics Unit of Instituto de Salud Carlos III collaborated on the integration. [Sarai Varona](https://github.com/svarona) and [Lili Andersson-Li](https://github.com/LilyAnderssonLee) carried out the original work.
 
@@ -56,9 +56,9 @@ The `test_hiv` profile provides the sample sheet and parameters for this exercis
 
    If your environment has sufficient resources, you can skip this step and delete `-c custom.config` from the command you choose below.
 
-4. Choose one of the following commands. Both use the `test_hiv` profile and write results to `results_test/`.
+4. Choose one of the following commands. Both use the `test_hiv` profile and write results to `results_test/`. Use full (absolute) paths for the HIVdb reference files; relative paths may not resolve correctly during pipeline execution. If you are running outside GitHub Codespaces, replace these with the full paths on your computer.
 
-   Run the local checkout you cloned in step 3:
+   Run the local checkout you cloned in step 2:
 
    **GitHub Codespaces, Linux, or Windows with WSL — Singularity**
 
@@ -93,7 +93,7 @@ The `test_hiv` profile provides the sample sheet and parameters for this exercis
    Alternatively, you can run the pipeline directly from GitHub by replacing `viralrecon/main.nf` with `nf-core/viralrecon -r dev` in either command above. For example, with Singularity:
 
    ```bash
-    nextflow run viralrecon/main.nf -profile test_hiv,singularity \
+    nextflow run nf-core/viralrecon -r dev -profile test_hiv,singularity \
        --outdir results_test -c custom.config \
        --hivdb_xml /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
        --apobec_drm /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobec_drms.json \
@@ -159,6 +159,12 @@ You can save pipeline parameters in a YAML file and pass it to Nextflow with `-p
 nextflow run nf-core/viralrecon -r dev -profile hiv,singularity -params-file example_params.yaml
 ```
 
-## Get help
+### View all available pipeline parameters
+
+You can find all available `nf-core/viralrecon` parameters in the [parameter documentation](https://nf-co.re/viralrecon/dev/parameters/) or in the [`nextflow_schema.json` file in the GitHub repository](https://github.com/nf-core/viralrecon/blob/dev/nextflow_schema.json).
+
+## Get help and contribute
 
 For questions about the pipeline, use the `#viralrecon` channel on the nf-core Slack workspace. [Join nf-core Slack](https://nf-co.re/join/slack) · [Open #viralrecon](https://nfcore.slack.com/channels/viralrecon)
+
+Contributions to the pipeline are welcome. You can report issues or suggest improvements in the [nf-core/viralrecon GitHub repository](https://github.com/nf-core/viralrecon).
