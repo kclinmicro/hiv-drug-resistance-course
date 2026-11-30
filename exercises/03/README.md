@@ -22,7 +22,7 @@ The pipeline's test dataset retains **0.02%** of the original reads from each sa
 
 ## Run the analysis with the `test_hiv` profile
 
-The `test_hiv` profile provides the sample sheet and parameters for this exercise. Step 3 provides commands for both Singularity and Docker. Use Singularity for GitHub Codespaces, Linux, or Windows with WSL, or Docker for macOS.
+The `test_hiv` profile provides the sample sheet and parameters for this exercise. Step 4 provides commands for both Singularity and Docker. Use Singularity for GitHub Codespaces, Linux, or Windows with WSL, or Docker for macOS.
 
 1. Create a working directory and run the remaining commands from `ex3`, outside the cloned `viralrecon` directory.
 
@@ -65,12 +65,12 @@ The `test_hiv` profile provides the sample sheet and parameters for this exercis
    ```bash
     nextflow run viralrecon/main.nf -profile test_hiv,singularity \
        --outdir results_test -c custom.config \
-       --hivdb_xml ../ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
-       --apobec_drm ../ex2/sierra-local/sierralocal/data/apobec_drms.json \
-       --apobec_csv ../ex2/sierra-local/sierralocal/data/apobecs.csv \
-       --unusual_csv ../ex2/sierra-local/sierralocal/data/rx-all_subtype-all.csv \
-       --sdrms_csv ../ex2/sierra-local/sierralocal/data/sdrms_hiv1.csv \
-       --mutation_csv ../ex2/sierra-local/sierralocal/data/mutation-type-pairs_hiv1.csv
+       --hivdb_xml /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
+       --apobec_drm /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobec_drms.json \
+       --apobec_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobecs.csv \
+       --unusual_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/rx-all_subtype-all.csv \
+       --sdrms_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/sdrms_hiv1.csv \
+       --mutation_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/mutation-type-pairs_hiv1.csv
    ```
 
    **macOS — Docker**
@@ -80,12 +80,12 @@ The `test_hiv` profile provides the sample sheet and parameters for this exercis
    ```bash
     nextflow run viralrecon/main.nf -profile test_hiv,docker \
        --outdir results_test -c custom.config \
-       --hivdb_xml ../ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
-       --apobec_drm ../ex2/sierra-local/sierralocal/data/apobec_drms.json \
-       --apobec_csv ../ex2/sierra-local/sierralocal/data/apobecs.csv \
-       --unusual_csv ../ex2/sierra-local/sierralocal/data/rx-all_subtype-all.csv \
-       --sdrms_csv ../ex2/sierra-local/sierralocal/data/sdrms_hiv1.csv \
-       --mutation_csv ../ex2/sierra-local/sierralocal/data/mutation-type-pairs_hiv1.csv
+       --hivdb_xml /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
+       --apobec_drm /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobec_drms.json \
+       --apobec_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobecs.csv \
+       --unusual_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/rx-all_subtype-all.csv \
+       --sdrms_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/sdrms_hiv1.csv \
+       --mutation_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/mutation-type-pairs_hiv1.csv
    ```
 
    If you skipped creating `custom.config`, delete `-c custom.config` from the command you choose.
@@ -95,12 +95,12 @@ The `test_hiv` profile provides the sample sheet and parameters for this exercis
    ```bash
     nextflow run viralrecon/main.nf -profile test_hiv,singularity \
        --outdir results_test -c custom.config \
-       --hivdb_xml ../ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
-       --apobec_drm ../ex2/sierra-local/sierralocal/data/apobec_drms.json \
-       --apobec_csv ../ex2/sierra-local/sierralocal/data/apobecs.csv \
-       --unusual_csv ../ex2/sierra-local/sierralocal/data/rx-all_subtype-all.csv \
-       --sdrms_csv ../ex2/sierra-local/sierralocal/data/sdrms_hiv1.csv \
-       --mutation_csv ../ex2/sierra-local/sierralocal/data/mutation-type-pairs_hiv1.csv
+       --hivdb_xml /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/HIVDB_10.2.xml \
+       --apobec_drm /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobec_drms.json \
+       --apobec_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/apobecs.csv \
+       --unusual_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/rx-all_subtype-all.csv \
+       --sdrms_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/sdrms_hiv1.csv \
+       --mutation_csv /workspaces/codespaces-blank/ex2/sierra-local/sierralocal/data/mutation-type-pairs_hiv1.csv
    ```
 
    Using `custom.config`, the analysis took approximately 10 minutes on a local Mac and 20 minutes in GitHub Codespaces. Runtime may vary depending on the computer and available resources.
