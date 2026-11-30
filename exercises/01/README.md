@@ -48,14 +48,14 @@ using Pixi instead of Conda, for greater speed and flexibility.
 
    This will create a file called `pixi.toml` inside the current folder.
 
-5. You can now run `pixi shell`,
-   so that all installed software is available in your `$PATH` variable:
+5. You can now run `pixi shell` to activate the Pixi environment we just created. 
+   So that all installed software is available in your `$PATH` variable:
 
    ```bash
    pixi shell
    ```
 
-   You can see that you have the pixi environment loaded by the `(ex1)` part
+   You can see that you have the pixi environment loaded by the `(codespaces-blank)` part
    added to the left in your terminal.
 
 6. Now you can install Nextflow, sierra-local, and some other required
@@ -74,9 +74,11 @@ using Pixi instead of Conda, for greater speed and flexibility.
 
     ```bash
     nextflow -h
+    ```
+    ```bash
     sierralocal -h
     ```
-
+    
     On Linux, WSL, or GitHub Codespaces, also check Singularity:
 
     ```bash
