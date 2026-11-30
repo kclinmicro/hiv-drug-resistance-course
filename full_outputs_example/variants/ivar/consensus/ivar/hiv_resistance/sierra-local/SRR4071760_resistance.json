@@ -1,0 +1,778 @@
+[
+  {
+    "inputSequence": {
+      "header": "Consensus_SRR4071760.consensus_threshold_0.9_quality_30",
+      "SHA512": "a0d4bd19bc3288e8bfecd5a8fd55bae1ecd1a65db1a3f6a0d96f0f291cdad13eb987f53cf8ee3eca6ebd6c0c1d471733ba5141ee8448fbd903e2f99a842c84fc"
+    },
+    "subtypeText": "",
+    "validationResults": [],
+    "alignedGeneSequences": [
+      {
+        "firstAA": 1,
+        "lastAA": 99,
+        "gene": {
+          "name": "PR",
+          "length": null
+        },
+        "mutations": [
+          {
+            "consensus": "T",
+            "position": 12,
+            "AAs": "K",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "T12K"
+          },
+          {
+            "consensus": "I",
+            "position": 13,
+            "AAs": "V",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "I13V"
+          },
+          {
+            "consensus": "L",
+            "position": 19,
+            "AAs": "I",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "L19I"
+          },
+          {
+            "consensus": "K",
+            "position": 20,
+            "AAs": "KR",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "K20KR"
+          },
+          {
+            "consensus": "E",
+            "position": 35,
+            "AAs": "DE",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "E35ED"
+          },
+          {
+            "consensus": "M",
+            "position": 36,
+            "AAs": "LM",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "M36ML"
+          },
+          {
+            "consensus": "N",
+            "position": 37,
+            "AAs": "_N",
+            "isInsertion": true,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "N37N"
+          },
+          {
+            "consensus": "R",
+            "position": 41,
+            "AAs": "K",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "R41K"
+          },
+          {
+            "consensus": "K",
+            "position": 43,
+            "AAs": "R",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "K43R"
+          },
+          {
+            "consensus": "L",
+            "position": 63,
+            "AAs": "P",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "L63P"
+          },
+          {
+            "consensus": "K",
+            "position": 70,
+            "AAs": "R",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "K70R"
+          },
+          {
+            "consensus": "L",
+            "position": 89,
+            "AAs": "M",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "L89M"
+          }
+        ],
+        "SDRMs": []
+      },
+      {
+        "firstAA": 1,
+        "lastAA": 339,
+        "gene": {
+          "name": "RT",
+          "length": null
+        },
+        "mutations": [
+          {
+            "consensus": "V",
+            "position": 60,
+            "AAs": "I",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "V60I"
+          },
+          {
+            "consensus": "D",
+            "position": 123,
+            "AAs": "E",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "D123E"
+          },
+          {
+            "consensus": "I",
+            "position": 135,
+            "AAs": "K",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "I135K"
+          },
+          {
+            "consensus": "D",
+            "position": 177,
+            "AAs": "E",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "D177E"
+          },
+          {
+            "consensus": "T",
+            "position": 200,
+            "AAs": "AT",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "T200TA"
+          },
+          {
+            "consensus": "R",
+            "position": 211,
+            "AAs": "K",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "R211K"
+          },
+          {
+            "consensus": "V",
+            "position": 245,
+            "AAs": "Q",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "V245Q"
+          },
+          {
+            "consensus": "A",
+            "position": 272,
+            "AAs": "P",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "A272P"
+          },
+          {
+            "consensus": "R",
+            "position": 284,
+            "AAs": "KR",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "R284KR"
+          },
+          {
+            "consensus": "T",
+            "position": 286,
+            "AAs": "AT",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "T286TA"
+          },
+          {
+            "consensus": "A",
+            "position": 288,
+            "AAs": "S",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "A288S"
+          },
+          {
+            "consensus": "V",
+            "position": 292,
+            "AAs": "I",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "V292I"
+          },
+          {
+            "consensus": "I",
+            "position": 293,
+            "AAs": "V",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "I293V"
+          },
+          {
+            "consensus": "E",
+            "position": 297,
+            "AAs": "T",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "E297T"
+          },
+          {
+            "consensus": "I",
+            "position": 309,
+            "AAs": "V",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "I309V"
+          },
+          {
+            "consensus": "V",
+            "position": 317,
+            "AAs": "A",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "V317A"
+          },
+          {
+            "consensus": "I",
+            "position": 326,
+            "AAs": "IV",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "I326IV"
+          },
+          {
+            "consensus": "Q",
+            "position": 334,
+            "AAs": "LQ",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "Q334QL"
+          },
+          {
+            "consensus": "Y",
+            "position": 339,
+            "AAs": "X",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": true,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "Y339X"
+          }
+        ],
+        "SDRMs": []
+      }
+    ],
+    "drugResistance": [
+      {
+        "version": {
+          "text": "10.2",
+          "publishDate": "2026-04-26"
+        },
+        "gene": {
+          "name": "PR"
+        },
+        "drugScores": [
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "ATV",
+              "displayAbbr": "ATV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "DRV",
+              "displayAbbr": "DRV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "FPV",
+              "displayAbbr": "FPV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "IDV",
+              "displayAbbr": "IDV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "LPV",
+              "displayAbbr": "LPV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "NFV",
+              "displayAbbr": "NFV"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "SQV",
+              "displayAbbr": "SQV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "PI"
+            },
+            "drug": {
+              "name": "TPV",
+              "displayAbbr": "TPV/r"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          }
+        ]
+      },
+      {
+        "version": {
+          "text": "10.2",
+          "publishDate": "2026-04-26"
+        },
+        "gene": {
+          "name": "RT"
+        },
+        "drugScores": [
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "ABC",
+              "displayAbbr": "ABC"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "AZT",
+              "displayAbbr": "AZT"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "D4T",
+              "displayAbbr": "D4T"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "DDI",
+              "displayAbbr": "DDI"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "FTC",
+              "displayAbbr": "FTC"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "LMV",
+              "displayAbbr": "3TC"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "TDF",
+              "displayAbbr": "TDF"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drug": {
+              "name": "ISL",
+              "displayAbbr": "ISL"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NNRTI"
+            },
+            "drug": {
+              "name": "DOR",
+              "displayAbbr": "DOR"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NNRTI"
+            },
+            "drug": {
+              "name": "EFV",
+              "displayAbbr": "EFV"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NNRTI"
+            },
+            "drug": {
+              "name": "ETR",
+              "displayAbbr": "ETR"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NNRTI"
+            },
+            "drug": {
+              "name": "NVP",
+              "displayAbbr": "NVP"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NNRTI"
+            },
+            "drug": {
+              "name": "RPV",
+              "displayAbbr": "RPV"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          },
+          {
+            "drugClass": {
+              "name": "NNRTI"
+            },
+            "drug": {
+              "name": "DPV",
+              "displayAbbr": "DPV"
+            },
+            "score": 0,
+            "level": 1,
+            "partialScores": [],
+            "text": "Susceptible"
+          }
+        ]
+      }
+    ]
+  }
+]

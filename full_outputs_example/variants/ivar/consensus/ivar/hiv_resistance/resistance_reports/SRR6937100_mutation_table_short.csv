@@ -1,0 +1,6 @@
+﻿Sample_name,Gene_name,Mutations,Mutations_type,Mutations_comments
+SRR6937100,IN,G149G,Other,
+SRR6937100,IN,N155H,Major,"N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold."
+SRR6937100,IN,V201I,Other,
+SRR6937100,IN,T218S,Other,
+SRR6937100,IN,L234I,Other,

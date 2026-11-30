@@ -1,0 +1,58 @@
+'PREPROCESS: FastQC (raw reads)':
+  all_sections:
+    DRR030302_1: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/5/DRR030302_1_fastqc.zip
+    DRR030302_2: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/6/DRR030302_2_fastqc.zip
+    SRR4071760_1: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/7/SRR4071760_1_fastqc.zip
+    SRR4071760_2: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/8/SRR4071760_2_fastqc.zip
+    SRR6937100_1: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/3/SRR6937100_1_fastqc.zip
+    SRR6937100_2: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/4/SRR6937100_2_fastqc.zip
+'PREPROCESS: Kraken 2':
+  all_sections:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/13/DRR030302.kraken2.report.txt
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/14/SRR4071760.kraken2.report.txt
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/12/SRR6937100.kraken2.report.txt
+'PREPROCESS: fastp (adapter trimming)':
+  all_sections:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/10/DRR030302.fastp.json
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/11/SRR4071760.fastp.json
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/9/SRR6937100.fastp.json
+'VARIANTS: BCFTools':
+  stats:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/33/DRR030302.bcftools_stats.txt
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/34/SRR4071760.bcftools_stats.txt
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/32/SRR6937100.bcftools_stats.txt
+'VARIANTS: Bowtie 2':
+  all_sections:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/16/DRR030302.bowtie2.log
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/17/SRR4071760.bowtie2.log
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/15/SRR6937100.bowtie2.log
+'VARIANTS: QUAST':
+  all_sections:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/28/quast.consensus/report.tsv
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/28/quast.consensus/report.tsv
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/28/quast.consensus/report.tsv
+'VARIANTS: SAMTools (MarkDuplicates)':
+  flagstat:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/19/DRR030302.sorted.bam.flagstat
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/20/SRR4071760.sorted.bam.flagstat
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/18/SRR6937100.sorted.bam.flagstat
+'VARIANTS: SAMTools (iVar)':
+  flagstat:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/19/DRR030302.sorted.bam.flagstat
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/20/SRR4071760.sorted.bam.flagstat
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/18/SRR6937100.sorted.bam.flagstat
+'VARIANTS: SAMTools (raw)':
+  flagstat:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/19/DRR030302.sorted.bam.flagstat
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/20/SRR4071760.sorted.bam.flagstat
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/18/SRR6937100.sorted.bam.flagstat
+'VARIANTS: SnpEff':
+  all_sections:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/30/DRR030302.snpeff.csv
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/31/SRR4071760.snpeff.csv
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/29/SRR6937100.snpeff.csv
+'VARIANTS: mosdepth':
+  genome_results:
+    DRR030302: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/22/DRR030302.mosdepth.global.dist.txt
+    SRR4071760: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/23/SRR4071760.mosdepth.global.dist.txt
+    SRR6937100: /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/8c/f7e15356cef5e8b853bad5d2fe2913/21/SRR6937100.mosdepth.global.dist.txt

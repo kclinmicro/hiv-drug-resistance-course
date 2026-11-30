@@ -1,0 +1,4 @@
+Assembly	# contigs (>= 0 bp)	# contigs (>= 1000 bp)	# contigs (>= 5000 bp)	# contigs (>= 10000 bp)	# contigs (>= 25000 bp)	# contigs (>= 50000 bp)	Total length (>= 0 bp)	Total length (>= 1000 bp)	Total length (>= 5000 bp)	Total length (>= 10000 bp)	Total length (>= 25000 bp)	Total length (>= 50000 bp)	# contigs	Largest contig	Total length	Reference length	GC (%)	Reference GC (%)	N50	NG50	N90	NG90	auN	auNG	L50	LG50	L90	LG90	# unaligned contigs	Unaligned length	# N's per 100 kbp
+SRR6937100.consensus	1	1	1	0	0	0	9719	9719	9719	0	0	0	1	9719	9719	9719	38.52	42.62	9719	9719	9719	9719	9719.0	9719.0	1	1	1	1	1 + 0 part	9719	95699.15
+DRR030302.consensus	1	1	1	0	0	0	9725	9725	9725	0	0	0	1	9725	9725	9719	40.24	42.62	9725	9725	9725	9725	9725.0	9731.0	1	1	1	1	1 + 0 part	9725	25017.99
+SRR4071760.consensus	1	1	1	0	0	0	9725	9725	9725	0	0	0	1	9725	9725	9719	39.22	42.62	9725	9725	9725	9725	9725.0	9731.0	1	1	1	1	1 + 0 part	9725	84791.77

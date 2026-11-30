@@ -1,0 +1,18 @@
+DRR030302_1:
+  Duplicate Reads: '4948.0'
+  Unique Reads: '5564.0'
+DRR030302_2:
+  Duplicate Reads: '4046.0'
+  Unique Reads: '6466.0'
+SRR4071760_1:
+  Duplicate Reads: '5723.0'
+  Unique Reads: '4859.0'
+SRR4071760_2:
+  Duplicate Reads: '5227.0'
+  Unique Reads: '5355.0'
+SRR6937100_1:
+  Duplicate Reads: '9180.0'
+  Unique Reads: '1304.0'
+SRR6937100_2:
+  Duplicate Reads: '8991.0'
+  Unique Reads: '1493.0'

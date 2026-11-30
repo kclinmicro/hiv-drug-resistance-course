@@ -1,0 +1,102 @@
+DRR030302:
+  duplicates_failed: 0
+  duplicates_passed: 0
+  flagstat_total: 8519
+  mapped_failed: 0
+  mapped_failed_pct: .nan
+  mapped_passed: 8519
+  mapped_passed_pct: 100.0
+  paired in sequencing_failed: 0
+  paired in sequencing_passed: 8519
+  properly paired_failed: 0
+  properly paired_failed_pct: .nan
+  properly paired_passed: 5340
+  properly paired_passed_pct: 62.68
+  read1_failed: 0
+  read1_passed: 4262
+  read2_failed: 0
+  read2_passed: 4257
+  secondary_failed: 0
+  secondary_passed: 0
+  singletons_failed: 0
+  singletons_failed_pct: .nan
+  singletons_passed: 19
+  singletons_passed_pct: 0.22
+  supplementary_failed: 0
+  supplementary_passed: 0
+  total_failed: 0
+  total_passed: 8519
+  with itself and mate mapped_failed: 0
+  with itself and mate mapped_passed: 8500
+  with mate mapped to a different chr (mapQ >= 5)_failed: 0
+  with mate mapped to a different chr (mapQ >= 5)_passed: 0
+  with mate mapped to a different chr_failed: 0
+  with mate mapped to a different chr_passed: 0
+SRR4071760:
+  duplicates_failed: 0
+  duplicates_passed: 0
+  flagstat_total: 13922
+  mapped_failed: 0
+  mapped_failed_pct: .nan
+  mapped_passed: 13922
+  mapped_passed_pct: 100.0
+  paired in sequencing_failed: 0
+  paired in sequencing_passed: 13922
+  properly paired_failed: 0
+  properly paired_failed_pct: .nan
+  properly paired_passed: 12744
+  properly paired_passed_pct: 91.54
+  read1_failed: 0
+  read1_passed: 6961
+  read2_failed: 0
+  read2_passed: 6961
+  secondary_failed: 0
+  secondary_passed: 0
+  singletons_failed: 0
+  singletons_failed_pct: .nan
+  singletons_passed: 0
+  singletons_passed_pct: 0.0
+  supplementary_failed: 0
+  supplementary_passed: 0
+  total_failed: 0
+  total_passed: 13922
+  with itself and mate mapped_failed: 0
+  with itself and mate mapped_passed: 13922
+  with mate mapped to a different chr (mapQ >= 5)_failed: 0
+  with mate mapped to a different chr (mapQ >= 5)_passed: 0
+  with mate mapped to a different chr_failed: 0
+  with mate mapped to a different chr_passed: 0
+SRR6937100:
+  duplicates_failed: 0
+  duplicates_passed: 0
+  flagstat_total: 16457
+  mapped_failed: 0
+  mapped_failed_pct: .nan
+  mapped_passed: 16457
+  mapped_passed_pct: 100.0
+  paired in sequencing_failed: 0
+  paired in sequencing_passed: 16457
+  properly paired_failed: 0
+  properly paired_failed_pct: .nan
+  properly paired_passed: 15640
+  properly paired_passed_pct: 95.04
+  read1_failed: 0
+  read1_passed: 8229
+  read2_failed: 0
+  read2_passed: 8228
+  secondary_failed: 0
+  secondary_passed: 0
+  singletons_failed: 0
+  singletons_failed_pct: .nan
+  singletons_passed: 1
+  singletons_passed_pct: 0.01
+  supplementary_failed: 0
+  supplementary_passed: 0
+  total_failed: 0
+  total_passed: 16457
+  with itself and mate mapped_failed: 0
+  with itself and mate mapped_passed: 16456
+  with mate mapped to a different chr (mapQ >= 5)_failed: 0
+  with mate mapped to a different chr (mapQ >= 5)_passed: 0
+  with mate mapped to a different chr_failed: 0
+  with mate mapped to a different chr_passed: 0

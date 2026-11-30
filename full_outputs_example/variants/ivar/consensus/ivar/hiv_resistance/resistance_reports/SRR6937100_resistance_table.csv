@@ -1,0 +1,6 @@
+﻿Sample_name,Gene_name,Drug_class,Drug_abbr,Drug_name,Total_score,Res_status
+SRR6937100,IN,INSTI,BIC,bictegravir,10,Potential Low-Level Resistance
+SRR6937100,IN,INSTI,CAB,cabotegravir,25,Low-Level Resistance
+SRR6937100,IN,INSTI,DTG,dolutegravir,10,Potential Low-Level Resistance
+SRR6937100,IN,INSTI,EVG,elvitegravir,60,High-Level Resistance
+SRR6937100,IN,INSTI,RAL,raltegravir,60,High-Level Resistance

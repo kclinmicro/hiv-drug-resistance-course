@@ -1,0 +1,9 @@
+100.00	8270	8270	U	0	unclassified
+  0.00	0	0	R	1	root
+  0.00	0	0	R1	131567	  cellular organisms
+  0.00	0	0	D	2	    Bacteria
+  0.00	0	0	P	1224	      Proteobacteria
+  0.00	0	0	C	1236	        Gammaproteobacteria
+  0.00	0	0	O	135622	          Alteromonadales
+  0.00	0	0	F	267890	            Shewanellaceae
+  0.00	0	0	G	22	              Shewanella

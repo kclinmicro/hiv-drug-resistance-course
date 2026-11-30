@@ -1,0 +1,99 @@
+DRR030302:
+  '# N''s per 100 kbp': 25017.99
+  '# contigs': 1.0
+  '# contigs (>= 0 bp)': 1.0
+  '# contigs (>= 1000 bp)': 1.0
+  '# contigs (>= 10000 bp)': 0.0
+  '# contigs (>= 25000 bp)': 0.0
+  '# contigs (>= 5000 bp)': 1.0
+  '# contigs (>= 50000 bp)': 0.0
+  '# unaligned contigs': 1.0
+  '# unaligned contigs_partial': 0.0
+  GC (%): 40.24
+  L50: 1.0
+  L90: 1.0
+  LG50: 1.0
+  LG90: 1.0
+  Largest contig: 9725.0
+  N50: 9725.0
+  N90: 9725.0
+  NG50: 9725.0
+  NG90: 9725.0
+  Reference GC (%): 42.62
+  Reference length: 9719.0
+  Total length: 9725.0
+  Total length (>= 0 bp): 9725.0
+  Total length (>= 1000 bp): 9725.0
+  Total length (>= 10000 bp): 0.0
+  Total length (>= 25000 bp): 0.0
+  Total length (>= 5000 bp): 9725.0
+  Total length (>= 50000 bp): 0.0
+  Unaligned length: 9725.0
+  auN: 9725.0
+  auNG: 9731.0
+SRR4071760:
+  '# N''s per 100 kbp': 84791.77
+  '# contigs': 1.0
+  '# contigs (>= 0 bp)': 1.0
+  '# contigs (>= 1000 bp)': 1.0
+  '# contigs (>= 10000 bp)': 0.0
+  '# contigs (>= 25000 bp)': 0.0
+  '# contigs (>= 5000 bp)': 1.0
+  '# contigs (>= 50000 bp)': 0.0
+  '# unaligned contigs': 1.0
+  '# unaligned contigs_partial': 0.0
+  GC (%): 39.22
+  L50: 1.0
+  L90: 1.0
+  LG50: 1.0
+  LG90: 1.0
+  Largest contig: 9725.0
+  N50: 9725.0
+  N90: 9725.0
+  NG50: 9725.0
+  NG90: 9725.0
+  Reference GC (%): 42.62
+  Reference length: 9719.0
+  Total length: 9725.0
+  Total length (>= 0 bp): 9725.0
+  Total length (>= 1000 bp): 9725.0
+  Total length (>= 10000 bp): 0.0
+  Total length (>= 25000 bp): 0.0
+  Total length (>= 5000 bp): 9725.0
+  Total length (>= 50000 bp): 0.0
+  Unaligned length: 9725.0
+  auN: 9725.0
+  auNG: 9731.0
+SRR6937100:
+  '# N''s per 100 kbp': 95699.15
+  '# contigs': 1.0
+  '# contigs (>= 0 bp)': 1.0
+  '# contigs (>= 1000 bp)': 1.0
+  '# contigs (>= 10000 bp)': 0.0
+  '# contigs (>= 25000 bp)': 0.0
+  '# contigs (>= 5000 bp)': 1.0
+  '# contigs (>= 50000 bp)': 0.0
+  '# unaligned contigs': 1.0
+  '# unaligned contigs_partial': 0.0
+  GC (%): 38.52
+  L50: 1.0
+  L90: 1.0
+  LG50: 1.0
+  LG90: 1.0
+  Largest contig: 9719.0
+  N50: 9719.0
+  N90: 9719.0
+  NG50: 9719.0
+  NG90: 9719.0
+  Reference GC (%): 42.62
+  Reference length: 9719.0
+  Total length: 9719.0
+  Total length (>= 0 bp): 9719.0
+  Total length (>= 1000 bp): 9719.0
+  Total length (>= 10000 bp): 0.0
+  Total length (>= 25000 bp): 0.0
+  Total length (>= 5000 bp): 9719.0
+  Total length (>= 50000 bp): 0.0
+  Unaligned length: 9719.0
+  auN: 9719.0
+  auNG: 9719.0

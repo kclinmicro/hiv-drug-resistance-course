@@ -1,0 +1,138 @@
+DRR030302_1:
+  '%GC': 40.0
+  Encoding: Sanger / Illumina 1.9
+  File type: Conventional base calls
+  Filename: DRR030302_1.gz
+  Mean Length: 242.0
+  Median Length: 251.0
+  Sequence length: 40-251
+  Total Bases: 2.5 Mbp
+  Total Sequences: 10512.0
+  adapter_content: pass
+  avg_sequence_length: 242.15239726027397
+  basic_statistics: pass
+  median_sequence_length: 251
+  overrepresented_sequences: warn
+  per_base_n_content: pass
+  per_base_sequence_content: fail
+  per_base_sequence_quality: pass
+  per_sequence_gc_content: fail
+  per_sequence_quality_scores: pass
+  sequence_duplication_levels: warn
+  sequence_length_distribution: warn
+  total_deduplicated_percentage: 52.92998477929984
+DRR030302_2:
+  '%GC': 40.0
+  Encoding: Sanger / Illumina 1.9
+  File type: Conventional base calls
+  Filename: DRR030302_2.gz
+  Mean Length: 242.0
+  Median Length: 251.0
+  Sequence length: 40-251
+  Total Bases: 2.5 Mbp
+  Total Sequences: 10512.0
+  adapter_content: pass
+  avg_sequence_length: 242.16010273972603
+  basic_statistics: pass
+  median_sequence_length: 251
+  overrepresented_sequences: warn
+  per_base_n_content: pass
+  per_base_sequence_content: fail
+  per_base_sequence_quality: fail
+  per_sequence_gc_content: fail
+  per_sequence_quality_scores: pass
+  sequence_duplication_levels: warn
+  sequence_length_distribution: warn
+  total_deduplicated_percentage: 61.51065449010654
+SRR4071760_1:
+  '%GC': 37.0
+  Encoding: Sanger / Illumina 1.9
+  File type: Conventional base calls
+  Filename: SRR4071760_1.gz
+  Mean Length: 238.0
+  Median Length: 251.0
+  Sequence length: 45-251
+  Total Bases: 2.5 Mbp
+  Total Sequences: 10582.0
+  adapter_content: pass
+  avg_sequence_length: 238.6103761103761
+  basic_statistics: pass
+  median_sequence_length: 251
+  overrepresented_sequences: warn
+  per_base_n_content: pass
+  per_base_sequence_content: fail
+  per_base_sequence_quality: pass
+  per_sequence_gc_content: warn
+  per_sequence_quality_scores: pass
+  sequence_duplication_levels: fail
+  sequence_length_distribution: warn
+  total_deduplicated_percentage: 45.91759591759592
+SRR4071760_2:
+  '%GC': 37.0
+  Encoding: Sanger / Illumina 1.9
+  File type: Conventional base calls
+  Filename: SRR4071760_2.gz
+  Mean Length: 238.0
+  Median Length: 251.0
+  Sequence length: 45-251
+  Total Bases: 2.5 Mbp
+  Total Sequences: 10582.0
+  adapter_content: pass
+  avg_sequence_length: 238.65025515025516
+  basic_statistics: pass
+  median_sequence_length: 251
+  overrepresented_sequences: warn
+  per_base_n_content: pass
+  per_base_sequence_content: fail
+  per_base_sequence_quality: pass
+  per_sequence_gc_content: warn
+  per_sequence_quality_scores: pass
+  sequence_duplication_levels: warn
+  sequence_length_distribution: warn
+  total_deduplicated_percentage: 50.6048006048006
+SRR6937100_1:
+  '%GC': 40.0
+  Encoding: Sanger / Illumina 1.9
+  File type: Conventional base calls
+  Filename: SRR6937100_1.gz
+  Mean Length: 123.0
+  Median Length: 136.0
+  Sequence length: 35-151
+  Total Bases: 1.2 Mbp
+  Total Sequences: 10484.0
+  adapter_content: pass
+  avg_sequence_length: 123.49275085845098
+  basic_statistics: pass
+  median_sequence_length: 137
+  overrepresented_sequences: fail
+  per_base_n_content: pass
+  per_base_sequence_content: fail
+  per_base_sequence_quality: pass
+  per_sequence_gc_content: fail
+  per_sequence_quality_scores: pass
+  sequence_duplication_levels: fail
+  sequence_length_distribution: warn
+  total_deduplicated_percentage: 12.438000763067532
+SRR6937100_2:
+  '%GC': 40.0
+  Encoding: Sanger / Illumina 1.9
+  File type: Conventional base calls
+  Filename: SRR6937100_2.gz
+  Mean Length: 123.0
+  Median Length: 135.0
+  Sequence length: 33-151
+  Total Bases: 1.2 Mbp
+  Total Sequences: 10484.0
+  adapter_content: pass
+  avg_sequence_length: 122.96728347958795
+  basic_statistics: pass
+  median_sequence_length: 137
+  overrepresented_sequences: fail
+  per_base_n_content: pass
+  per_base_sequence_content: fail
+  per_base_sequence_quality: pass
+  per_sequence_gc_content: fail
+  per_sequence_quality_scores: pass
+  sequence_duplication_levels: fail
+  sequence_length_distribution: warn
+  total_deduplicated_percentage: 14.240747806180847

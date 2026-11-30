@@ -1,0 +1,87 @@
+BAM2CODFREQ:
+  python: 3.9.23
+BCFTOOLS_QUERY:
+  bcftools: 1.23.1
+BCFTOOLS_SORT:
+  bcftools: 1.23.1
+BCFTOOLS_STATS:
+  bcftools: 1.23.1
+BOWTIE2_ALIGN:
+  bowtie2: 2.5.5
+  pigz: 2.8
+  samtools: 1.24
+BOWTIE2_BUILD:
+  bowtie2: 2.5.5
+CAT_FASTQ:
+  cat: 9.5
+CONSENSUS_LIFTOFF:
+  liftoff: 1.6.3
+EXTRACT_CONSENSUS_REGIONS:
+  python: 3.13.2
+FASTP:
+  fastp: 1.4.0
+FASTQC_RAW:
+  fastqc: 0.13.0
+FASTQC_TRIM:
+  fastqc: 0.13.0
+GFF2JSON:
+  python: 3.13.2
+HTSLIB_BGZIPTABIX:
+  htslib: 1.24
+  xz: 5.8.3
+IVAR_CONSENSUS:
+  ivar: 1.4.4
+IVAR_VARIANTS:
+  ivar: 1.4.4
+IVAR_VARIANTS_TO_VCF:
+  python: 3.13.2
+KRAKEN2_KRAKEN2:
+  kraken2: 2.1.6
+  pigz: 2.8
+MAKE_VARIANTS_LONG_TABLE:
+  python: 3.13.2
+MOSDEPTH_GENOME:
+  gzip: 1.14
+  mosdepth: 0.3.14
+NEXTCLADE_DATASETGET:
+  nextclade-dataset: 2025-09-09--12-13-13Z
+  nextclade: 3.21.2
+NEXTCLADE_RUN:
+  nextclade: 3.21.2
+PICARD_COLLECTMULTIPLEMETRICS:
+  picard: 3.5.0
+PLOT_BASE_DENSITY:
+  r-base: 4.2.0
+PLOT_MOSDEPTH_REGIONS_GENOME:
+  r-base: 4.2.0
+QUAST:
+  quast: 5.3.0
+RESISTANCE_REPORT:
+  python: 3.13.2
+RESISTANCE_TABLES:
+  python: 3.13.2
+SAMTOOLS_FAIDX:
+  samtools: 1.24
+SAMTOOLS_FLAGSTAT:
+  samtools: 1.24
+SAMTOOLS_IDXSTATS:
+  samtools: 1.24
+SAMTOOLS_INDEX:
+  samtools: 1.24
+SAMTOOLS_SORT:
+  samtools: 1.24
+SAMTOOLS_STATS:
+  samtools: 1.24
+SIERRALOCAL:
+  sierra-local: 0.4.3
+SNPEFF_ANN:
+  snpeff: 5.0e
+SNPEFF_BUILD:
+  snpeff: 5.0e
+SNPSIFT_EXTRACTFIELDS:
+  snpsift: 4.3 
+UNTAR_KRAKEN2_DB:
+  untar: 1.34
+Workflow:
+    nf-core/viralrecon: v3.1.0dev
+    Nextflow: 25.10.4

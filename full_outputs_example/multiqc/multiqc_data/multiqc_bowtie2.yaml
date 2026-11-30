@@ -1,0 +1,42 @@
+DRR030302:
+  overall_alignment_rate: 99.71
+  paired_aligned_discord_one: 1570
+  paired_aligned_mate_multi: 17
+  paired_aligned_mate_multi_halved: 8.5
+  paired_aligned_mate_none: 25
+  paired_aligned_mate_none_halved: 12.5
+  paired_aligned_mate_one: 22
+  paired_aligned_mate_one_halved: 11.0
+  paired_aligned_multi: 50
+  paired_aligned_none: 1602
+  paired_aligned_one: 2620
+  paired_total: 4272
+  total_reads: 4272
+SRR4071760:
+  overall_alignment_rate: 99.89
+  paired_aligned_discord_one: 588
+  paired_aligned_mate_multi: 1
+  paired_aligned_mate_multi_halved: 0.5
+  paired_aligned_mate_none: 16
+  paired_aligned_mate_none_halved: 8.0
+  paired_aligned_mate_one: 1
+  paired_aligned_mate_one_halved: 0.5
+  paired_aligned_multi: 13
+  paired_aligned_none: 597
+  paired_aligned_one: 6359
+  paired_total: 6969
+  total_reads: 6969
+SRR6937100:
+  overall_alignment_rate: 99.5
+  paired_aligned_discord_one: 408
+  paired_aligned_mate_multi: 0
+  paired_aligned_mate_multi_halved: 0.0
+  paired_aligned_mate_none: 83
+  paired_aligned_mate_none_halved: 41.5
+  paired_aligned_mate_one: 1
+  paired_aligned_mate_one_halved: 0.5
+  paired_aligned_multi: 12
+  paired_aligned_none: 450
+  paired_aligned_one: 7808
+  paired_total: 8270
+  total_reads: 8270

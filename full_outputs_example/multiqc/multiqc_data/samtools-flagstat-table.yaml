@@ -1,0 +1,33 @@
+DRR030302:
+  Diff chr (mapQ >= 5): 0.0
+  Duplicates: 0.0
+  Mapped: 0.008518999999999999
+  Mate mapped to diff chr: 0.0
+  Paired in Sequencing: 0.008518999999999999
+  Properly Paired: 0.00534
+  Self and mate mapped: 0.008499999999999999
+  Singletons: 1.8999999999999998e-05
+  Total Passed QC: 0.008518999999999999
+  Total Reads: 0.008518999999999999
+SRR4071760:
+  Diff chr (mapQ >= 5): 0.0
+  Duplicates: 0.0
+  Mapped: 0.013921999999999999
+  Mate mapped to diff chr: 0.0
+  Paired in Sequencing: 0.013921999999999999
+  Properly Paired: 0.012744
+  Self and mate mapped: 0.013921999999999999
+  Singletons: 0.0
+  Total Passed QC: 0.013921999999999999
+  Total Reads: 0.013921999999999999
+SRR6937100:
+  Diff chr (mapQ >= 5): 0.0
+  Duplicates: 0.0
+  Mapped: 0.016457
+  Mate mapped to diff chr: 0.0
+  Paired in Sequencing: 0.016457
+  Properly Paired: 0.015639999999999998
+  Self and mate mapped: 0.016456
+  Singletons: 1.0e-06
+  Total Passed QC: 0.016457
+  Total Reads: 0.016457

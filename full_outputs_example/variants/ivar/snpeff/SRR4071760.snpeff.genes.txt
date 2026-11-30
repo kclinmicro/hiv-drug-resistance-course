@@ -1,0 +1,11 @@
+# The following table is formatted as tab separated values. 
+#GeneName	GeneId	TranscriptId	BioType	variants_impact_HIGH	variants_impact_LOW	variants_impact_MODERATE	variants_impact_MODIFIER	variants_effect_downstream_gene_variant	variants_effect_frameshift_variant	variants_effect_missense_variant	variants_effect_splice_region_variant	variants_effect_stop_gained	variants_effect_synonymous_variant	variants_effect_upstream_gene_variant
+CA	gene-CA	TRANSCRIPT_gene-CA	protein_coding	0	0	0	240	240	0	0	0	0	0	0
+IN	gene-IN	TRANSCRIPT_gene-IN	protein_coding	0	0	0	240	0	0	0	0	0	0	240
+PR	gene-PR	TRANSCRIPT_gene-PR	protein_coding	7	19	20	194	142	7	20	1	0	19	52
+RT	gene-RT	TRANSCRIPT_gene-RT	protein_coding	5	95	42	98	0	5	42	0	0	95	98
+env	gene-env	TRANSCRIPT_gene-env	protein_coding	0	0	0	240	0	0	0	0	0	0	240
+gag	gene-gag	TRANSCRIPT_gene-gag	protein_coding	6	19	34	181	181	6	34	2	0	19	0
+pol	gene-pol	TRANSCRIPT_gene-pol	protein_coding	16	125	95	4	0	15	95	0	1	125	4
+rev	gene-rev	TRANSCRIPT_gene-rev	protein_coding	0	0	0	240	0	0	0	0	0	0	240
+vif	gene-vif	TRANSCRIPT_gene-vif	protein_coding	0	0	0	240	0	0	0	0	0	0	240

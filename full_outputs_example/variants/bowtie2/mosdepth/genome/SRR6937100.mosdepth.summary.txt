@@ -1,0 +1,5 @@
+chrom	length	bases	mean	min	max
+HXB2_x_ConsensusB	9719	2009919	206.80	0	14119
+HXB2_x_ConsensusB_region	9719	2009919	206.80	0	14119
+total	9719	2009919	206.80	0	14119
+total_region	9719	2009919	206.80	0	14119

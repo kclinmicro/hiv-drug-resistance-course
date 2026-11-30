@@ -1,0 +1,48 @@
+DRR030302:
+  '# INDELs': 72
+  '# Input reads': 21024
+  '# Mapped reads': 8519
+  '# Missense variants': 660
+  '# Ns per 100kb consensus': 25017.99
+  '# SNPs': 927
+  '# Trimmed reads (fastp)': 8544
+  '# Trimmed reads (iVar)': 8519
+  '% Coverage > 10x': 85.0
+  '% Coverage > 1x': 95.0
+  '% Mapped reads': 99.71
+  '% Non-host reads (Kraken 2)': 100.0
+  Coverage median: 142
+  Nextclade clade: B
+  Pangolin lineage: NA
+SRR4071760:
+  '# INDELs': 18
+  '# Input reads': 21164
+  '# Mapped reads': 13922
+  '# Missense variants': 185
+  '# Ns per 100kb consensus': 84791.77
+  '# SNPs': 219
+  '# Trimmed reads (fastp)': 13938
+  '# Trimmed reads (iVar)': 13922
+  '% Coverage > 10x': 16.0
+  '% Coverage > 1x': 16.0
+  '% Mapped reads': 99.89
+  '% Non-host reads (Kraken 2)': 100.0
+  Coverage median: NA
+  Nextclade clade: B
+  Pangolin lineage: NA
+SRR6937100:
+  '# INDELs': 1
+  '# Input reads': 20968
+  '# Mapped reads': 16457
+  '# Missense variants': 22
+  '# Ns per 100kb consensus': 95699.15
+  '# SNPs': 30
+  '# Trimmed reads (fastp)': 16540
+  '# Trimmed reads (iVar)': 16457
+  '% Coverage > 10x': 7.000000000000001
+  '% Coverage > 1x': 7.000000000000001
+  '% Mapped reads': 99.5
+  '% Non-host reads (Kraken 2)': 100.0
+  Coverage median: NA
+  Nextclade clade: other
+  Pangolin lineage: NA

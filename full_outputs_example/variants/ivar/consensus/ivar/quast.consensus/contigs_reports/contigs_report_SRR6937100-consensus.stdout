@@ -1,0 +1,47 @@
+Aligning contigs to reference...
+	Aligning contigs to the reference
+Filtering alignments...
+Parsing coords...
+Loading reference...
+	Loaded [HXB2_x_ConsensusB]
+	Total Regions: 1
+	Total Region Length: 9719
+Analyzing contigs...
+CONTIG: Consensus_SRR6937100.consensus_threshold_0.9_quality_30 (9719bp)
+		This contig is unaligned. (9719 bp)
+		Unaligned bases: 9719 (number of Ns: 9301)
+
+Analyzing coverage...
+Writing SNPs into /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/4e/cc3ded35f4ab8093990108c91e0e6b/quast.consensus/contigs_reports/minimap_output/SRR6937100-consensus.used_snps
+
+Analysis is finished!
+Founded SNPs were written into /Users/lili.li.2/project/ECDC_course/hiv/hands-on/ex3/work/4e/cc3ded35f4ab8093990108c91e0e6b/quast.consensus/contigs_reports/minimap_output/SRR6937100-consensus.used_snps
+
+Results:
+	Local Misassemblies: 0
+	Misassemblies: 0
+		Relocations: 0
+		Translocations: 0
+		Inversions: 0
+	Scaffold gap extensive misassemblies: 0
+	Scaffold gap local misassemblies: 0
+	Misassembled Contigs: 0
+	Misassembled Contig Bases: 0
+	Misassemblies Inter-Contig Overlap ("Extra" Aligned Bases): 0
+Unaligned Contigs: 1 + 0 part
+Half Unaligned Contigs with Misassemblies: 0
+Unaligned Bases in Fully and Partially Unaligned Contigs: 418
+
+Ambiguously Mapped Contigs: 0
+Total Bases in Ambiguously Mapped Contigs: 0
+"Extra" Aligned Bases in Ambiguously Mapped Contigs: 0
+Note that --allow-ambiguity option was set to "one" and only first alignment per each of these contigs was used (there is no "extra" aligned bases).
+
+	Covered Bases in Reference: 0
+	Raw Aligned Bases in Assembly: 0
+	Total Aligned Bases in Assembly (with "Extras"): 0
+
+	SNPs: 0
+	Insertions: 0
+	Deletions: 0
+

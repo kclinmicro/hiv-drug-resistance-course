@@ -1,0 +1,288 @@
+[
+  {
+    "inputSequence": {
+      "header": "Consensus_SRR6937100.consensus_threshold_0.9_quality_30",
+      "SHA512": "20e45d8fa2f958328cec20fb5346432507874868f747cf727c76ea47ba462bd9fcdae940e6cfea96354c053afcf370c48c2863442e8213b4f4fde3e087beef53"
+    },
+    "subtypeText": "",
+    "validationResults": [],
+    "alignedGeneSequences": [
+      {
+        "firstAA": 145,
+        "lastAA": 287,
+        "gene": {
+          "name": "IN",
+          "length": null
+        },
+        "mutations": [
+          {
+            "consensus": "Q",
+            "position": 148,
+            "AAs": "*ACDEFGHIKLMNPQRSTVWY",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "Q148X"
+          },
+          {
+            "consensus": "G",
+            "position": 149,
+            "AAs": "*GR",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": true,
+            "isApobecDRM": false,
+            "isUnusual": true,
+            "isSDRM": false,
+            "hasStop": true,
+            "primaryType": "Other",
+            "text": "G149RG*"
+          },
+          {
+            "consensus": "V",
+            "position": 151,
+            "AAs": "*ACDEFGHIKLMNPQRSTVWY",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Accessory",
+            "text": "V151X"
+          },
+          {
+            "consensus": "N",
+            "position": 155,
+            "AAs": "H",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": true,
+            "hasStop": false,
+            "primaryType": "Major",
+            "text": "N155H"
+          },
+          {
+            "consensus": "V",
+            "position": 201,
+            "AAs": "I",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "V201I"
+          },
+          {
+            "consensus": "T",
+            "position": 218,
+            "AAs": "S",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "T218S"
+          },
+          {
+            "consensus": "L",
+            "position": 234,
+            "AAs": "I",
+            "isInsertion": false,
+            "isDeletion": false,
+            "isApobecMutation": false,
+            "isApobecDRM": false,
+            "isUnusual": false,
+            "isSDRM": false,
+            "hasStop": false,
+            "primaryType": "Other",
+            "text": "L234I"
+          }
+        ],
+        "SDRMs": [
+          {
+            "text": "N155H"
+          }
+        ]
+      }
+    ],
+    "drugResistance": [
+      {
+        "version": {
+          "text": "10.2",
+          "publishDate": "2026-04-26"
+        },
+        "gene": {
+          "name": "IN"
+        },
+        "drugScores": [
+          {
+            "drugClass": {
+              "name": "INSTI"
+            },
+            "drug": {
+              "name": "BIC",
+              "displayAbbr": "BIC"
+            },
+            "score": 10,
+            "level": 2,
+            "partialScores": [
+              {
+                "mutations": [
+                  {
+                    "text": "N155H",
+                    "primaryType": "Major",
+                    "triggeredAAs": "H",
+                    "comments": [
+                      {
+                        "type": "Major",
+                        "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold."
+                      }
+                    ]
+                  }
+                ],
+                "score": 10.0
+              }
+            ],
+            "text": "Potential Low-Level Resistance"
+          },
+          {
+            "drugClass": {
+              "name": "INSTI"
+            },
+            "drug": {
+              "name": "CAB",
+              "displayAbbr": "CAB"
+            },
+            "score": 25,
+            "level": 3,
+            "partialScores": [
+              {
+                "mutations": [
+                  {
+                    "text": "N155H",
+                    "primaryType": "Major",
+                    "triggeredAAs": "H",
+                    "comments": [
+                      {
+                        "type": "Major",
+                        "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold."
+                      }
+                    ]
+                  }
+                ],
+                "score": 25.0
+              }
+            ],
+            "text": "Low-Level Resistance"
+          },
+          {
+            "drugClass": {
+              "name": "INSTI"
+            },
+            "drug": {
+              "name": "DTG",
+              "displayAbbr": "DTG"
+            },
+            "score": 10,
+            "level": 2,
+            "partialScores": [
+              {
+                "mutations": [
+                  {
+                    "text": "N155H",
+                    "primaryType": "Major",
+                    "triggeredAAs": "H",
+                    "comments": [
+                      {
+                        "type": "Major",
+                        "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold."
+                      }
+                    ]
+                  }
+                ],
+                "score": 10.0
+              }
+            ],
+            "text": "Potential Low-Level Resistance"
+          },
+          {
+            "drugClass": {
+              "name": "INSTI"
+            },
+            "drug": {
+              "name": "EVG",
+              "displayAbbr": "EVG"
+            },
+            "score": 60,
+            "level": 5,
+            "partialScores": [
+              {
+                "mutations": [
+                  {
+                    "text": "N155H",
+                    "primaryType": "Major",
+                    "triggeredAAs": "H",
+                    "comments": [
+                      {
+                        "type": "Major",
+                        "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold."
+                      }
+                    ]
+                  }
+                ],
+                "score": 60.0
+              }
+            ],
+            "text": "High-Level Resistance"
+          },
+          {
+            "drugClass": {
+              "name": "INSTI"
+            },
+            "drug": {
+              "name": "RAL",
+              "displayAbbr": "RAL"
+            },
+            "score": 60,
+            "level": 5,
+            "partialScores": [
+              {
+                "mutations": [
+                  {
+                    "text": "N155H",
+                    "primaryType": "Major",
+                    "triggeredAAs": "H",
+                    "comments": [
+                      {
+                        "type": "Major",
+                        "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold."
+                      }
+                    ]
+                  }
+                ],
+                "score": 60.0
+              }
+            ],
+            "text": "High-Level Resistance"
+          }
+        ]
+      }
+    ]
+  }
+]
