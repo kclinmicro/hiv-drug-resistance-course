@@ -62,7 +62,7 @@ using Pixi instead of Conda, for greater speed and flexibility.
    tools via Pixi:
 
     ```bash
-    pixi add nextflow=25.10.4 sierra-local=0.4.4 python=3.10 tree singularity
+    pixi add nextflow=26.04.0 sierra-local=0.4.4 python=3.10 tree singularity
     ```
 
     This command includes Singularity for Linux, WSL, and GitHub Codespaces. If you are running locally on a **Mac**, omit `singularity` and use `Docker` for Exercise 3.
